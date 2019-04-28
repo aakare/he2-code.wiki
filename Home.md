@@ -1,1 +1,3 @@
-Welcome to the he2-code wiki!
+# The goal of the He2 wiki is for you to become an He2 expert in **less than 1 hour**.
+
+Links below.
